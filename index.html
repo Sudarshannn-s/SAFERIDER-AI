@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ESP32 Thermal Safety Dashboard</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<h1>🔥 LIVE SAFETY DASHBOARD</h1>
+
+<div id="status" class="status normal">Loading...</div>
+
+<div class="cards">
+    <div class="card">🌡 Temp<br><span id="temp">--</span> °C</div>
+    <div class="card">💨 CO<br><span id="co">--</span></div>
+    <div class="card">🔥 Smoke<br><span id="smoke">--</span></div>
+    <div class="card">🔌 Relay<br><span id="relay">--</span></div>
+</div>
+
+<canvas id="tempChart"></canvas>
+<canvas id="gasChart"></canvas>
+
+<script src="/static/chart.js"></script>
+</body>
+</html>

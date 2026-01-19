@@ -1,0 +1,40 @@
+body {
+    background: #0f172a;
+    color: white;
+    font-family: Arial;
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 20px;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.card {
+    background: #1e293b;
+    padding: 15px;
+    border-radius: 10px;
+    width: 150px;
+}
+
+.status {
+    margin: 20px;
+    padding: 15px;
+    font-size: 22px;
+    border-radius: 10px;
+}
+
+.normal { background: green; }
+.warning { background: orange; }
+.danger { background: red; }
+.gas { background: purple; }
+
+canvas {
+    max-width: 90%;
+    margin: 25px auto;
+}
